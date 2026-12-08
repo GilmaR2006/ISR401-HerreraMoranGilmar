@@ -1,0 +1,89 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish]{babel}
+\usepackage{geometry}
+\geometry{left=2cm,right=2cm,top=2cm,bottom=2cm}
+\usepackage{xcolor}
+\usepackage{array,tabularx,booktabs,longtable}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{microtype}
+\definecolor{azul}{HTML}{18324B}
+\definecolor{verde}{HTML}{167C80}
+\definecolor{grisclaro}{HTML}{F1F5F6}
+\pagestyle{fancy}
+\fancyhf{}
+\lhead{\textcolor{azul}{UTEQ -- ISR-401}}
+\rhead{\textcolor{verde}{Coevaluación}}
+\cfoot{\thepage}
+\titleformat{\section}{\large\bfseries\color{verde}}{}{0em}{}
+\renewcommand{\arraystretch}{1.25}
+\setlength{\parindent}{0pt}
+\begin{document}
+\begin{center}
+{\small UNIVERSIDAD TÉCNICA ESTATAL DE QUEVEDO}\\[5pt]
+{\LARGE\bfseries\color{azul} REPORTE DE COEVALUACIÓN}\\[3pt]
+{\small Actividad académica: Gestión y trazabilidad de requisitos}
+\end{center}
+\vspace{8pt}
+\rowcolors{1}{grisclaro}{white}
+\begin{tabularx}{\textwidth}{>{\bfseries}p{2.8cm}X >{\bfseries}p{2.8cm}X}
+Evaluador & Herrera Moran Gilmar Javier & Asignatura & Ingeniería de Requerimientos\\
+Equipo evaluado & AALM & Equipo evaluador & H\\
+Actividad & GA-SUM-02 (EXP-1) & Fecha registrada & 1 de diciembre de 2026\\
+Tema & \multicolumn{3}{X}{TraceCloud: gestión y trazabilidad de requisitos de software}\\
+Expositores & \multicolumn{3}{X}{Alvia, Llerena y Morán}
+\end{tabularx}
+
+\section{01. Valoración de la presentación}
+La revisión considera el contenido expuesto, la demostración de la herramienta, la claridad de la explicación y el respaldo bibliográfico. La escala utilizada en el registro va de 1 a 4.
+
+\small
+\begin{longtable}{p{3.2cm}c p{10.2cm}}
+\rowcolor{azul}
+\color{white}\textbf{Aspecto revisado} & \color{white}\textbf{Nivel} & \color{white}\textbf{Observación}\\
+\endfirsthead
+\rowcolor{azul}
+\color{white}\textbf{Aspecto revisado} & \color{white}\textbf{Nivel} & \color{white}\textbf{Observación}\\
+\endhead
+Cobertura de la actividad & 4 & Se abordaron los fundamentos y las funciones de TraceCloud, junto con el procedimiento de uso y una comparación. En la demostración se registraron historias de usuario y requisitos funcionales del caso Fabro Arriendos, y se mostró cómo vincularlos.\\
+Base conceptual & 4 & La exposición distinguió la elicitación, la gestión y la trazabilidad de requisitos. Como respaldo se mencionaron IREB y SWEBOK.\\
+Aplicación y comparación técnica & 4 & La comparación con Jira utilizó criterios identificables: finalidad de cada herramienta, posibilidades de trazabilidad y alcance de uso.\\
+Análisis de pertinencia & 3 & Se comentaron condiciones para adoptar la herramienta y algunas limitaciones, entre ellas la revisión humana y la falta de confirmación de compatibilidad ReqIF. Habría sido conveniente conectar con mayor precisión dos razones de selección con las necesidades concretas de Fabro Arriendos.\\
+Comunicación y material visual & 3 & Las intervenciones se percibieron ordenadas y comprensibles. El tiempo estimado fue de 10 a 12 minutos y las diapositivas conservaron una línea gráfica uniforme. No se registró una comprobación de legibilidad desde la parte posterior del aula ni preguntas técnicas del docente.\\
+Referencias y atribución & 3 & Se incluyeron ocho referencias bibliográficas. Las capturas usadas como evidencia del equipo estaban identificadas, aunque no todas mostraban junto a la imagen los datos de autor, año y URL.\\
+\end{longtable}
+\normalsize
+
+\section{02. Resultado cuantitativo}
+Se aplica la ponderación indicada para cada dimensión. El resultado se obtiene dividiendo la suma ponderada entre 40.
+
+\begin{center}
+\begin{tabular}{lrrr}
+\toprule
+\textbf{Dimensión} & \textbf{Peso} & \textbf{Nivel} & \textbf{Producto}\\
+\midrule
+Cobertura de la actividad & 10\% & 4 & 40\\
+Base conceptual & 20\% & 4 & 80\\
+Aplicación y comparación técnica & 15\% & 4 & 60\\
+Análisis de pertinencia & 20\% & 3 & 60\\
+Comunicación y material visual & 25\% & 3 & 75\\
+Referencias y atribución & 10\% & 3 & 30\\
+\bottomrule
+\end{tabular}
+\end{center}
+\[
+N=\frac{10(4)+20(4)+15(4)+20(3)+25(3)+10(3)}{40}
+=\boxed{8{,}63/10}
+\]
+
+\section{03. Comentario de cierre}
+\textbf{Aspecto positivo.} La demostración hizo visible la relación entre historias de usuario y requisitos funcionales. La cadena BR-1, FR-1 y TC-1/TC-2 sirvió como ejemplo concreto para entender la trazabilidad.
+
+\textbf{Oportunidad de mejora.} Para fortalecer la recomendación de TraceCloud, conviene explicar de qué manera sus funciones responden a necesidades específicas de Fabro Arriendos, especialmente el seguimiento de cambios y la conservación de vínculos entre requisitos.
+
+\vfill
+{\footnotesize\color{gray}Nota: este reporte reorganiza y reformula las observaciones del registro de la actividad proporcionado. La valoración debe ser revisada por el evaluador antes de su entrega.}
+\end{document}
