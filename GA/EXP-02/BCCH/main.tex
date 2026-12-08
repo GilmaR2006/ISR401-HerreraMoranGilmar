@@ -1,0 +1,90 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,provide=*]{babel}
+\usepackage{geometry}
+\geometry{left=2cm,right=2cm,top=2cm,bottom=2cm}
+\usepackage[table]{xcolor}
+\usepackage{array,tabularx,booktabs,longtable}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage[expansion=false]{microtype}
+\usepackage{amsmath}
+\definecolor{azul}{HTML}{18324B}
+\definecolor{verde}{HTML}{167C80}
+\definecolor{grisclaro}{HTML}{F1F5F6}
+\pagestyle{fancy}
+\fancyhf{}
+\lhead{\textcolor{azul}{UTEQ -- ISR-401}}
+\rhead{\textcolor{verde}{Coevaluación}}
+\cfoot{\thepage}
+\titleformat{\section}{\large\bfseries\color{verde}}{}{0em}{}
+\renewcommand{\arraystretch}{1.25}
+\setlength{\parindent}{0pt}
+\begin{document}
+\begin{center}
+{\small UNIVERSIDAD TÉCNICA ESTATAL DE QUEVEDO}\\[5pt]
+{\LARGE\bfseries\color{azul} REPORTE DE COEVALUACIÓN}\\[3pt]
+{\small Actividad académica: IA generativa en la elicitación de requisitos}
+\end{center}
+\vspace{8pt}
+\rowcolors{1}{grisclaro}{white}
+\begin{tabularx}{\textwidth}{>{\bfseries}p{3.1cm}X >{\bfseries}p{3.1cm}X}
+Evaluador & Herrera Moran Gilmar Javier & Asignatura & Ingeniería de Requerimientos\\
+Equipo evaluado & BCCH & Equipo evaluador & H\\
+Actividad & GA-SUM-02 (EXP-1) & Fecha registrada & 1 de diciembre de 2026\\
+Tema & \multicolumn{3}{X}{IA generativa como apoyo a la elicitación de requisitos}\\
+Expositor & \multicolumn{3}{X}{Contreras}
+\end{tabularx}
+
+\section{01. Valoración de la presentación}
+La revisión considera el contenido expuesto, la demostración con la herramienta, la claridad de la explicación y el respaldo bibliográfico. La escala utilizada en el registro va de 0 a 4.
+
+\small
+\begin{longtable}{p{3.2cm}c p{10.2cm}}
+\rowcolor{azul}
+\color{white}\textbf{Aspecto revisado} & \color{white}\textbf{Nivel} & \color{white}\textbf{Observación}\\
+\endfirsthead
+\rowcolor{azul}
+\color{white}\textbf{Aspecto revisado} & \color{white}\textbf{Nivel} & \color{white}\textbf{Observación}\\
+\endhead
+Cobertura de la actividad & 3 & Se explicaron los fundamentos de la elicitación de requisitos, el uso de la IA generativa y sus riesgos, junto con la importancia de revisar lo que genera. Se hizo una demostración en Gemini, pero no se reprodujo por completo la prueba original, por lo que el cumplimiento de la guía fue parcial.\\
+Base conceptual & 3 & La explicación se mantuvo en conceptos generales sobre elicitación, modelos de lenguaje y generación de posibles requisitos. No se registró un respaldo explícito en IEEE 29148, SWEBOK ni IREB.\\
+Aplicación y comparación técnica & 1 & La demostración se realizó solo con Gemini. No se evidenció comparación entre dos o más herramientas ni criterios específicos para contrastarlas.\\
+Análisis de pertinencia & 2 & En el ejemplo de PrintFlow se identificaron errores en las preguntas y requisitos propuestos por la IA, y se recomendó validarlos antes de incorporarlos al proyecto. No se registraron dos razones específicas que justificaran esa recomendación para PrintFlow.\\
+Comunicación y material visual & 2 & La exposición se estimó entre 8 y 10 minutos, frente a los 12 establecidos. El docente no realizó preguntas técnicas. No se comprobó si las diapositivas eran legibles desde la parte posterior del aula.\\
+Referencias y atribución & 0 & No se observaron referencias bibliográficas ni fuentes visibles que respaldaran la información presentada.\\
+\end{longtable}
+\normalsize
+
+\section{02. Resultado cuantitativo}
+Se aplica la ponderación indicada para cada dimensión. El resultado se obtiene dividiendo la suma ponderada entre 40.
+
+\begin{center}
+\begin{tabular}{lrrr}
+\toprule
+\textbf{Dimensión} & \textbf{Peso} & \textbf{Nivel} & \textbf{Producto}\\
+\midrule
+Cobertura de la actividad & 10\% & 3 & 30\\
+Base conceptual & 20\% & 3 & 60\\
+Aplicación y comparación técnica & 15\% & 1 & 15\\
+Análisis de pertinencia & 20\% & 2 & 40\\
+Comunicación y material visual & 25\% & 2 & 50\\
+Referencias y atribución & 10\% & 0 & 0\\
+\bottomrule
+\end{tabular}
+\end{center}
+\[
+N=\frac{10(3)+20(3)+15(1)+20(2)+25(2)+10(0)}{40}
+=\frac{195}{40}=\boxed{\text{4,88}/10}
+\]
+
+\section{03. Comentario de cierre}
+\textbf{Aspecto positivo.} La demostración en Gemini mostró cómo una herramienta de IA puede generar preguntas y posibles requisitos, y dejó ver que sus respuestas pueden contener errores y requieren validación humana.
+
+\textbf{Oportunidad de mejora.} Comparar al menos dos herramientas de IA con el mismo escenario de PrintFlow, usando criterios como exactitud de los requisitos, manejo de información ambigua y cantidad de correcciones necesarias; justificar la recomendación con razones específicas del proyecto; y respaldar los conceptos con estándares (IEEE 29148, SWEBOK, IREB) y fuentes académicas visibles.
+
+\vfill
+{\footnotesize\color{gray}Nota: valoración basada en mis apuntes durante la exposición; no se dispuso del archivo original de las diapositivas.}
+\end{document}
