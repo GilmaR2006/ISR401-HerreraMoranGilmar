@@ -1,0 +1,92 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,provide=*]{babel}
+\usepackage{geometry}
+\geometry{left=2cm,right=2cm,top=2cm,bottom=2cm}
+\usepackage[table]{xcolor}
+\usepackage{array,tabularx,booktabs,longtable}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage[expansion=false]{microtype}
+\usepackage{amsmath}
+\definecolor{azul}{HTML}{18324B}
+\definecolor{verde}{HTML}{167C80}
+\definecolor{grisclaro}{HTML}{F1F5F6}
+\pagestyle{fancy}
+\fancyhf{}
+\lhead{\textcolor{azul}{UTEQ -- ISR-401}}
+\rhead{\textcolor{verde}{Coevaluación}}
+\cfoot{\thepage}
+\titleformat{\section}{\large\bfseries\color{verde}}{}{0em}{}
+\renewcommand{\arraystretch}{1.25}
+\setlength{\parindent}{0pt}
+\begin{document}
+\begin{center}
+{\small UNIVERSIDAD TÉCNICA ESTATAL DE QUEVEDO}\\[5pt]
+{\LARGE\bfseries\color{azul} REPORTE DE COEVALUACIÓN}\\[3pt]
+{\small Actividad académica: Técnicas de elicitación y herramientas automatizadas}
+\end{center}
+\vspace{8pt}
+\rowcolors{1}{grisclaro}{white}
+\begin{tabularx}{\textwidth}{>{\bfseries}p{3.1cm}X >{\bfseries}p{3.1cm}X}
+Evaluador & Herrera Moran Gilmar Javier & Asignatura & Ingeniería de Requerimientos\\
+Equipo evaluado & FNR & Equipo evaluador & H\\
+Actividad & GA-SUM-02 (EXP-1) & Fecha registrada & 1 de diciembre de 2026\\
+Tema & \multicolumn{3}{X}{Técnicas de elicitación y herramientas automatizadas para la Ingeniería de Requerimientos: aplicación de StrictDoc en el proyecto Pauly Creative's Craft}\\
+Expositor & \multicolumn{3}{X}{Rivera Rodríguez Joseph Jeremy}
+\end{tabularx}
+
+\section{01. Valoración de la presentación}
+La revisión considera el contenido expuesto, la comparación de herramientas, la claridad de la explicación y el respaldo bibliográfico. La escala utilizada en el registro va de 0 a 4.
+
+\small
+\begin{longtable}{p{3.2cm}c p{10.2cm}}
+\rowcolor{azul}
+\color{white}\textbf{Aspecto revisado} & \color{white}\textbf{Nivel} & \color{white}\textbf{Observación}\\
+\endfirsthead
+\rowcolor{azul}
+\color{white}\textbf{Aspecto revisado} & \color{white}\textbf{Nivel} & \color{white}\textbf{Observación}\\
+\endhead
+Cumplimiento de la guía & 3 & Se explicaron distintas técnicas para obtener requisitos, se revisaron herramientas de forma comparativa y se presentó una propuesta para el proyecto. Los resultados de StrictDoc se mostraron en la diapositiva 13, pero mediante capturas o contenido preparado, sin ejecutar la herramienta durante la presentación.\\
+Fundamentación conceptual & 4 & Se desarrollaron entrevistas semiestructuradas, observación no participante, conocimiento tácito y triangulación de información, con fundamentos de IREB que respaldaron los contenidos.\\
+Desarrollo técnico & 4 & Se comparó Jira, Enterprise Architect y StrictDoc con siete aspectos, entre ellos organización de la información, trazabilidad y control de versiones. Los datos de la comparación se sustentaron con referencias.\\
+Análisis y recomendación & 4 & La elección de StrictDoc se justificó con las condiciones de Pauly Creative's Craft: tamaño, uso de Git y GitHub, costos y necesidad de mantener los requisitos relacionados. Se señalaron tres dificultades de implementación con acciones para reducir sus efectos.\\
+Comunicación oral y visual & 2 & La secuencia fue clara. El tiempo estimado fue de 9 a 11 minutos, frente a los 12 establecidos. En las diapositivas 11 y 12 algunos fragmentos de código y comandos aparecieron incompletos o recortados. El docente no hizo preguntas técnicas y no se verificó la visibilidad desde el fondo del aula.\\
+Fuentes y créditos & 3 & Se incluyeron ocho referencias, entre ellas la documentación oficial de StrictDoc, y se identificaron los resultados de la herramienta y el repositorio. Algunas referencias estaban incompletas por no tener URL o DOI.\\
+\end{longtable}
+\normalsize
+
+\section{02. Resultado cuantitativo}
+Se aplica la ponderación indicada para cada dimensión. El resultado se obtiene dividiendo la suma ponderada entre 40.
+
+\begin{center}
+\begin{tabular}{lrrr}
+\toprule
+\textbf{Dimensión} & \textbf{Peso} & \textbf{Nivel} & \textbf{Producto}\\
+\midrule
+Cumplimiento de la guía & 10\% & 3 & 30\\
+Fundamentación conceptual & 20\% & 4 & 80\\
+Desarrollo técnico & 15\% & 4 & 60\\
+Análisis y recomendación & 20\% & 4 & 80\\
+Comunicación oral y visual & 25\% & 2 & 50\\
+Fuentes y créditos & 10\% & 3 & 30\\
+\midrule
+\textbf{Total} & 100\% & & \textbf{330}\\
+\bottomrule
+\end{tabular}
+\end{center}
+\[
+N=\frac{10(3)+20(4)+15(4)+20(4)+25(2)+10(3)}{40}
+=\frac{330}{40}=\boxed{\text{8,25}/10}
+\]
+
+\section{03. Comentario de cierre}
+\textbf{Aspecto positivo.} La explicación de por qué StrictDoc convenía al proyecto tuvo en cuenta tanto las características del trabajo como los posibles inconvenientes. Además, la relación entre la necesidad N-01, el requisito RF-01 y el caso de prueba CP-01 mostró cómo mantener la trazabilidad durante el desarrollo.
+
+\textbf{Oportunidad de mejora.} Reorganizar el contenido técnico de las diapositivas 11 y 12, repartiendo el código y los comandos en más diapositivas para que se vean completos, y completar los enlaces y datos faltantes de las referencias.
+
+\vfill
+{\footnotesize\color{gray}Nota: valoración basada en las observaciones registradas durante la exposición.}
+\end{document}
