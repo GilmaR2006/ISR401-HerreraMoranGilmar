@@ -1,0 +1,120 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,es-nodecimaldot]{babel}
+\usepackage{geometry,tabularx,array,amsmath,xcolor,fancyhdr}
+\geometry{margin=2cm}
+\definecolor{verde}{HTML}{17633C}
+\pagestyle{fancy}\fancyhf{}\lhead{\small ISR-401 | EV-PRAC-02}\rhead{\small Paralelo A}\cfoot{\thepage}
+\setlength{\headheight}{14pt}\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\renewcommand{\arraystretch}{1.25}
+\begin{document}
+\begin{center}
+{\large Universidad Técnica Estatal de Quevedo}\\
+Facultad de Ciencias de la Computación -- Carrera de Software\\[5pt]
+{\Large\bfseries\color{verde} EV-PRAC-02 -- SUM}\\
+Parte P: prueba práctica escrita -- Transcripción de respuestas
+\end{center}
+\textbf{Estudiante:} Herrera Morán Gilmar Javier\\
+\textbf{Curso:} 4to Software ``A'' \hfill \textbf{Fecha:} 09/12/2026\\
+\textbf{Asignatura:} Ingeniería de Requerimientos (ISR-401)\\
+\textbf{Docente:} Dr. Gleiston Guerrero
+\section*{T1}
+\begin{tabularx}{\textwidth}{|l|p{4cm}|X|}\hline
+\textbf{ID}&\textbf{Clasificación}&\textbf{Justificación}\\\hline
+R01&Funcional&Permite registrar las entregas con código del socio, litros y hora durante la ruta.\\\hline
+R02&Requisito de dominio&Cumple la norma sanitaria sobre acidez y establece cuándo rechazar la leche.\\\hline
+R03&No funcional -- Eficiencia&Exige completar el registro en menos de 30 segundos en el 95\%.\\\hline
+R04&Funcional&Permite obtener los datos de los socios desde el sistema contable.\\\hline
+R05&No funcional -- Usabilidad&Facilita que un recolector nuevo aprenda a registrar una entrega en menos de 2 min.\\\hline
+R06&No funcional -- Seguridad&Protege los datos bancarios y de pagos mediante cifrado y control de acceso.\\\hline
+R07&No funcional -- Fiabilidad&Permite continuar trabajando sin señal durante 6 horas.\\\hline
+R08&Restricción&Obliga a desarrollar una aplicación web en instalarla en el servidor existente.\\\hline
+R09&Restricción&Establece un plazo máximo y un presupuesto de 10000 dólares.\\\hline
+R10&No requisito&Describe la situación actual de los cálculos manuales.\\\hline
+R11&Funcional&Calcula la liquidación quincenal considerando litros, precio vigente y descuentos.\\\hline
+R12&Funcional&Notifica al gerente cuando un socio reduce sus entregas un 30\% respecto a su promedio.\\\hline
+R13&Funcional&Permite consultar desde una aplicación móvil las entregas y el próximo pago.\\\hline
+\end{tabularx}
+\newpage
+En R07 también existe una función de sincronización, su característica principal es la continuidad del servicio ante la falta de conexión. En R04 se podría mencionar además la interoperabilidad.
+\section*{T2}
+\begin{tabularx}{\textwidth}{|l|p{4cm}|X|}\hline
+\textbf{Categoría}&\textbf{Requisitos}&\textbf{Justificación}\\\hline
+Must&R01, R02, R03, R06, R07, R11&Son esenciales para registrar entregas, cumplir la norma sanitaria, trabajar sin señal, proteger datos y realizar pagos.\\\hline
+Should&R04, R05&La integración contable y la facilidad de aprendizaje mejoran el funcionamiento del sistema.\\\hline
+Could&R12&La alerta al gerente es útil, pero el sistema puede funcionar sin ella inicialmente.\\\hline
+Won't&R13&La aplicación nativa Android e iOS no cabe en el presupuesto ni en el plazo establecidos.\\\hline
+\end{tabularx}
+\subsection*{Comprobación de capacidad}
+Requisitos priorizados: 10 \hfill Must: 6
+\[\%=\frac{6}{10}\times100=60\%\quad\rightarrow\quad\text{Cumple el límite.}\]
+\subsection*{Requisitos que no se priorizan}
+\begin{itemize}
+\item R08: Es una restricción tecnológica y de instalación.
+\item R09: Es una restricción del proyecto sobre plazo y presupuesto.
+\item R10: Describe el proceso actual, no una necesidad futura del producto.
+\end{itemize}
+Esta distribución toma en cuenta que el gerente considera indispensable la liquidación R11 y que el técnico de calidad no acepta negociar R02 y R06.
+\newpage
+\section*{T3}
+\textbf{R01}
+\begin{align*} P&=0.4(5)+0.3(5)+0.2(4)+0.1(3)\\ P&=2+1.5+0.8+0.3=\boxed{4.6}\end{align*}
+\textbf{R02}
+\begin{align*} P&=0.4(3)+0.3(2)+0.2(5)+0.1(3)\\ P&=1.2+0.6+1+0.3=\boxed{3.1}\end{align*}
+\textbf{R03}
+\begin{align*} P&=0.4(3)+0.3(5)+0.2(2)+0.1(4)\\ P&=1.2+1.5+0.4+0.4=\boxed{3.5}\end{align*}
+\textbf{R05}
+\begin{align*} P&=0.4(2)+0.3(4)+0.2(2)+0.1(3)\\ P&=0.8+1.2+0.4+0.3=\boxed{2.7}\end{align*}
+\textbf{R06}
+\begin{align*} P&=0.4(4)+0.3(2)+0.2(5)+0.1(4)\\ P&=1.6+0.6+1+0.4=\boxed{3.6}\end{align*}
+\textbf{R07}
+\begin{align*} P&=0.4(4)+0.3(5)+0.2(3)+0.1(1)\\ R&=1.6+1.5+0.6+1=\boxed{3.8}\end{align*}
+\textbf{R11}
+\begin{align*} P&=0.4(5)+0.3(3)+0.2(3)+0.1(2)\\ P&=2+0.9+0.6+0.2=\boxed{3.7}\end{align*}
+\textbf{R12}
+\begin{align*} P&=0.4(3)+0.3(4)+0.2(4)+0.1(2)\\ P&=1.2+1.2+0.8+0.2=\boxed{3.4}\end{align*}
+\textbf{R13}
+\begin{align*} P&=0.4(5)+0.3(1)+0.2(1)+0.1(1)\\ P&=2+0.3+0.2+0.1=\boxed{2.6}\end{align*}
+\newpage
+\subsection*{Orden de mayor a menor}
+\begin{center}
+\begin{tabular}{|c|c|c|}\hline
+\textbf{Puesto}&\textbf{Requisito}&\textbf{Puntaje}\\\hline
+1&R01&4.6\\\hline 2&R07&3.8\\\hline 3&R11&3.7\\\hline 4&R06&3.6\\\hline 5&R03&3.5\\\hline 6&R12&3.4\\\hline 7&R02&3.1\\\hline 8&R05&2.7\\\hline 9&R13&2.6\\\hline
+\end{tabular}
+\end{center}
+\subsection*{Diferencia entre MoSCoW y votación ponderada}
+\begin{enumerate}
+\item El requisito R02 es Must porque cumple una norma sanitaria obligatoria, aunque obtiene solamente 3.1 puntos. Esto demuestra que la votación no siempre determina la prioridad final.
+\item El requisito R13 obtiene 2.6 puntos porque tiene poco apoyo del recolector, técnico y encargado de sistemas. Además, queda como Won't porque la aplicación no cabe en el presupuesto ni en el plazo.
+\item El requisito R07 obtiene 3.8 puntos y ocupa el segundo lugar porque el recolector necesita trabajar sin señal durante las rutas rurales.
+\end{enumerate}
+\section*{T4}
+\subsection*{Conflicto 1: Aplicación móvil vs. aplicación web}
+\begin{itemize}
+\item \textbf{Requisitos:} R13, R08 y R09.
+\item \textbf{Interesados:} Gerente y encargado de sistemas.
+\item \textbf{Posiciones:} El gerente quiere una aplicación móvil y sistemas prefiere una web por presupuesto y tiempo.
+\item \textbf{Tipo:} De intereses y estructural.
+\item \textbf{Resolución (win-win):} Crear una web adaptable a celulares y dejar la aplicación nativa para una segunda fase.
+\item \textbf{Cambio en MoSCoW:} R13 pasa a Could en su versión web.
+\end{itemize}
+\subsection*{Conflicto 2: Rapidez vs. control de calidad}
+\begin{itemize}
+\item \textbf{Requisitos:} R02 y R03.
+\item \textbf{Interesados:} Recolector y técnico de calidad.
+\item \textbf{Posiciones:} El recolector quiere registrar rápidamente, mientras que calidad exige cumplir las normas sanitarias.
+\item \textbf{Tipo:} De intereses.
+\item \textbf{Resolución (compromiso):} El recolector registra las entregas y el técnico realiza el control de acidez en el centro de acopio.
+\item \textbf{Cambio en MoSCoW:} R02 y R03 permanecen como Must.
+\end{itemize}
+\newpage
+\section*{Declaración de uso de inteligencia artificial}
+(Esta sección no forma parte de la transcripción de la prueba.)
+\begin{itemize}
+\item \textbf{Herramienta y versión:} Claude (Anthropic), modelo Claude Sonnet 5.5.
+\item \textbf{Uso:} elaboración de la carátula, comparación de \texttt{main.tex} con las fotografías, ajustes de fidelidad en \LaTeX{} (encabezados T1--T4 y tres textos), redacción de esta declaración y del \texttt{README.md}, y organización de los archivos.
+\item \textbf{Verificación:} cotejo con las fotografías de \texttt{evidencias/} y compilación con pdfLaTeX.
+\end{itemize}
+\end{document}
