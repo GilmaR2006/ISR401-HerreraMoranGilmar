@@ -1,42 +1,157 @@
+
 # ISR-401 — Ingeniería de Requerimientos
 
-**Estudiante:** Herrera Moran Gilmar Javier
-**Asignatura:** Ingeniería de Requerimientos (ISR-401) · 4.º nivel, paralelo A · UTEQ
-**Docente:** Gleiston Cicerón Guerrero Ulloa, PhD
+**Estudiante:** Herrera Moran Gilmar Javier  
+**Universidad:** Universidad Técnica Estatal de Quevedo (UTEQ)  
+**Carrera:** Ingeniería en Software  
+**Nivel:** Cuarto nivel · Paralelo A  
+**Asignatura:** Ingeniería de Requerimientos (ISR-401)  
+**Docente:** Gleiston Cicerón Guerrero Ulloa, PhD.
 
-Repositorio personal con las actividades de la asignatura. Cada actividad está en su propia carpeta, con su propio `README.md` que explica cómo compilar.
+---
 
-## Actividades
+## Descripción del repositorio
 
-| Carpeta | Actividad | Contenido principal |
+Este repositorio contiene el desarrollo de las actividades académicas correspondientes a la asignatura de **Ingeniería de Requerimientos (ISR-401)**, cursada en la carrera de Ingeniería en Software de la Universidad Técnica Estatal de Quevedo.
+
+Su propósito es organizar, documentar y mantener un registro de los trabajos realizados durante el período académico. Se incluyen talleres, trabajos individuales, evaluaciones prácticas y actividades de aprendizaje experimental.
+
+Cada actividad cuenta con su propia carpeta, donde se almacenan los documentos fuente, archivos PDF, referencias bibliográficas, imágenes, evidencias y recursos complementarios, según los requerimientos de cada trabajo.
+
+## Actividades académicas
+
+| Carpeta | Actividad | Tipo |
 |---|---|---|
-| [FORM-TL-01/](https://github.com/GilmaR2006/ISR401-HerreraMoranGilmar/tree/main/FORM-TL-01) | Taller de identificación y clasificación de tipos de requisitos (formativa) | `main.tex`, `main.pdf`, `portada_sga.tex`, `portada_sga.pdf` |
-| [TA-IND-01/](https://github.com/GilmaR2006/ISR401-HerreraMoranGilmar/tree/main/TA-IND-01) | Trabajo individual: IEEE 29148 y tipos de requisitos de un sistema conocido (sumativa) | `main.tex`, `main.pdf`, `referencias.bib`, `figuras/`, `portada_sga_TA-IND-01.tex`, `portada_sga_TA-IND-01.pdf` |
-| [EV-PRAC-01/](https://github.com/GilmaR2006/ISR401-HerreraMoranGilmar/tree/main/EV-PRAC-01) | Evaluación de la Unidad I, caso FRÍOVAC: transcripción fiel de la prueba escrita a mano (sumativa) | `main.tex`, `main.pdf`, `referencias.bib`, `logoband.png`, `evidencias/`, `portada_EV-PRAC-01_1pag.tex`, `portada_EV-PRAC-01_1pag.pdf` |
+| [FORM-TL-01](FORM-TL-01/) | Taller de identificación y clasificación de tipos de requisitos. | Formativa |
+| [TA-IND-01](TA-IND-01/) | Trabajo individual sobre la norma IEEE 29148 y los tipos de requisitos de un sistema conocido. | Sumativa |
+| [EV-PRAC-01](EV-PRAC-01/) | Evaluación práctica de la Unidad I, caso FRÍOVAC: transcripción y documentación de la prueba escrita. | Sumativa |
+| [EV-PRAC-02](EV-PRAC-02/) | Segunda evaluación práctica de la asignatura. | Evaluativa |
+| [GA/EXP-02](GA/EXP-02/) | Actividad de aprendizaje y experiencia experimental. | Práctica |
+| [TA-TAR-02](TA-TAR-02/) | Priorización de requisitos mediante los métodos MoSCoW, Kano y votación ponderada, aplicada a un sistema de transporte interparroquial. | Sumativa |
 
-## Compilación
+## Estructura del repositorio
 
-Todos los documentos se compilan con pdfLaTeX (TeX Live 2022 o superior, MiKTeX u Overleaf), codificación UTF-8. Las instrucciones exactas, el orden de comandos y las dependencias de cada actividad están en el `README.md` de su carpeta:
+```text
+ISR401-HerreraMoranGilmar/
+│
+├── EV-PRAC-01/
+│   └── Evaluación práctica de la Unidad I
+│
+├── EV-PRAC-02/
+│   └── Segunda evaluación práctica
+│
+├── FORM-TL-01/
+│   └── Taller de identificación y clasificación
+│
+├── GA/
+│   └── EXP-02/
+│       └── Actividad de aprendizaje experimental
+│
+├── TA-IND-01/
+│   └── Trabajo individual IEEE 29148
+│
+├── TA-TAR-02/
+│   └── Priorización de requisitos
+│
+└── README.md
+```
 
-- [FORM-TL-01/README.md](https://github.com/GilmaR2006/ISR401-HerreraMoranGilmar/blob/main/FORM-TL-01/README.md)
-- [TA-IND-01/README.md](https://github.com/GilmaR2006/ISR401-HerreraMoranGilmar/blob/main/TA-IND-01/README.md)
-- [EV-PRAC-01/README.md](https://github.com/GilmaR2006/ISR401-HerreraMoranGilmar/blob/main/EV-PRAC-01/README.md)
+*Nota: Cada directorio contiene los archivos correspondientes a su actividad académica. La organización puede ampliarse conforme se incorporen nuevos trabajos.*
 
-### Resumen para EV-PRAC-01
+## Herramientas y tecnologías utilizadas
+
+Para el desarrollo de las actividades se utilizan diferentes herramientas tecnológicas:
+
+- **LaTeX:** elaboración y estructuración de documentos académicos.
+- **pdfLaTeX:** compilación de documentos fuente en formato PDF.
+- **BibTeX:** gestión de referencias bibliográficas.
+- **Git:** control de versiones y seguimiento de modificaciones.
+- **GitHub:** almacenamiento y publicación de los trabajos académicos.
+- **Overleaf:** edición y compilación de documentos LaTeX en línea.
+- **Python:** apoyo en cálculos y procesamiento de información cuando la actividad lo requiere.
+
+## Compilación de documentos
+
+Los documentos elaborados en LaTeX pueden compilarse mediante TeX Live, MiKTeX u Overleaf, utilizando pdfLaTeX y codificación UTF-8.
+
+### Requisitos generales
+
+- Tener instalado un entorno de distribución LaTeX.
+- Disponer del compilador pdfLaTeX.
+- Contar con BibTeX cuando existan referencias bibliográficas.
+- Mantener los archivos complementarios en sus respectivas carpetas.
+
+### Descargar el repositorio
+
+Para obtener una copia local del proyecto, ejecutar:
 
 ```bash
 git clone https://github.com/GilmaR2006/ISR401-HerreraMoranGilmar.git
-cd ISR401-HerreraMoranGilmar/EV-PRAC-01
+```
+
+Ingresar al directorio principal:
+
+```bash
+cd ISR401-HerreraMoranGilmar
+```
+
+### Ejemplo de compilación: FORM-TL-01
+
+```bash
+cd FORM-TL-01
+pdflatex main.tex
+pdflatex main.tex
+```
+
+Para generar la portada:
+
+```bash
+pdflatex portada_sga.tex
+```
+
+### Ejemplo de compilación: TA-IND-01
+
+```bash
+cd TA-IND-01
 pdflatex main.tex
 bibtex main
 pdflatex main.tex
 pdflatex main.tex
 ```
 
-- Compilador: `pdflatex`
-- Archivo principal: `EV-PRAC-01/main.tex`
-- Dependencias: `referencias.bib`, `logoband.png` y las fotografías de `evidencias/` (`hoja-01.jpg`, `hoja-02.jpg`, `hoja-03.jpg`)
+### Ejemplo de compilación: EV-PRAC-01
 
-## Datos personales
+```bash
+cd EV-PRAC-01
+pdflatex main.tex
+bibtex main
+pdflatex main.tex
+pdflatex main.tex
+```
 
-No se publican datos personales de terceros en este repositorio.
+**Importante:** Los procedimientos de compilación pueden variar según la estructura y las dependencias de cada actividad. Se recomienda consultar el README individual de cada carpeta cuando esté disponible.
+
+## Control de versiones
+
+El repositorio utiliza Git y GitHub para registrar las modificaciones realizadas, incorporar nuevas actividades y conservar un historial de los trabajos desarrollados.
+
+**Repositorio oficial:**
+
+https://github.com/GilmaR2006/ISR401-HerreraMoranGilmar
+
+## Consideraciones finales
+
+Este repositorio constituye un espacio de organización y seguimiento del aprendizaje adquirido en la asignatura de Ingeniería de Requerimientos. Mediante las diferentes actividades se desarrollan conocimientos relacionados con la identificación, clasificación, especificación, análisis y priorización de requisitos, aplicando técnicas, metodologías y normas utilizadas en la ingeniería de software.
+
+Los documentos se mantienen organizados para facilitar su consulta, revisión y evaluación académica.
+
+## Datos personales y privacidad
+
+No se publican datos personales de terceros ni información privada que no sea necesaria para la presentación de las actividades académicas.
+
+---
+
+**Autor:** Herrera Moran Gilmar Javier  
+**Universidad Técnica Estatal de Quevedo (UTEQ)**  
+**Carrera:** Ingeniería en Software  
+**Asignatura:** Ingeniería de Requerimientos (ISR-401)
