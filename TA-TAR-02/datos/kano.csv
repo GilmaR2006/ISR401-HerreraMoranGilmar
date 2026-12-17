@@ -1,0 +1,41 @@
+participante,caracteristica,funcional,disfuncional
+P01,Consultar rutas y destinos,1,1
+P01,Consultar horarios y turnos,2,2
+P01,Ver asientos disponibles,3,2
+P01,Comprar boleto en linea,2,1
+P01,Recibir boleto digital,2,2
+P01,Respuesta en 3 s o menos,1,3
+P01,Disponibilidad del sistema,1,2
+P01,Letras y colores legibles,2,3
+P02,Consultar rutas y destinos,3,3
+P02,Consultar horarios y turnos,3,3
+P02,Ver asientos disponibles,3,3
+P02,Comprar boleto en linea,3,2
+P02,Recibir boleto digital,2,2
+P02,Respuesta en 3 s o menos,2,2
+P02,Disponibilidad del sistema,1,3
+P02,Letras y colores legibles,1,3
+P03,Consultar rutas y destinos,1,2
+P03,Consultar horarios y turnos,1,3
+P03,Ver asientos disponibles,1,4
+P03,Comprar boleto en linea,1,3
+P03,Recibir boleto digital,1,2
+P03,Respuesta en 3 s o menos,1,3
+P03,Disponibilidad del sistema,1,3
+P03,Letras y colores legibles,1,3
+P04,Consultar rutas y destinos,2,3
+P04,Consultar horarios y turnos,1,1
+P04,Ver asientos disponibles,4,1
+P04,Comprar boleto en linea,1,2
+P04,Recibir boleto digital,1,1
+P04,Respuesta en 3 s o menos,1,3
+P04,Disponibilidad del sistema,2,1
+P04,Letras y colores legibles,3,1
+P05,Consultar rutas y destinos,2,1
+P05,Consultar horarios y turnos,3,1
+P05,Ver asientos disponibles,2,1
+P05,Comprar boleto en linea,3,1
+P05,Recibir boleto digital,1,2
+P05,Respuesta en 3 s o menos,1,2
+P05,Disponibilidad del sistema,3,1
+P05,Letras y colores legibles,1,4

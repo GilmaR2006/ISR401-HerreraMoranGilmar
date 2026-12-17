@@ -1,0 +1,131 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[spanish]{babel}
+\usepackage{lmodern}
+\usepackage[margin=2cm]{geometry}
+\usepackage{tabularx,longtable,array,hyperref}
+\title{Priorización de requisitos con MoSCoW, Kano y votación ponderada\\
+\large TA-TAR-02 --- Cooperativa de transporte interparroquial: boletos y turnos}
+\author{Herrera Morán Gilmar Javier}
+\date{Diciembre de 2026}
+\begin{document}
+\maketitle
+\section{Introducción y dominio}
+El dominio asignado es una cooperativa de transporte interparroquial que necesita gestionar la venta de boletos y los turnos. Los interesados considerados son los pasajeros, que consultan y compran; los choferes, que dependen de los turnos; y los boleteros y administradores, que registran ventas y mantienen rutas y horarios. El alcance incluye la consulta de rutas, horarios y asientos, la compra con boleto digital y la administración básica. El objetivo es decidir qué requisitos entran en la primera versión combinando MoSCoW \cite{dsdm}, Kano \cite{kano1984} y votación ponderada \cite{berander2005}. Como RF04 recoge nombre, cédula y teléfono, el tratamiento de estos datos debe cumplir la Ley Orgánica de Protección de Datos Personales \cite{lopdp2021}.
+\section{Requisitos (ISO/IEC/IEEE 29148)}
+Los requisitos se redactan según ISO/IEC/IEEE 29148 \cite{iso29148}.
+\begin{longtable}{|p{1.1cm}|p{12.3cm}|p{1.8cm}|}\hline
+ID & Requisito & Esfuerzo\\ \hline
+\endhead
+RF01 & El sistema deberá mostrar al pasajero las rutas y destinos disponibles. & 8 h \\ \hline
+RF02 & El sistema deberá mostrar al pasajero los horarios y turnos de la ruta seleccionada. & 8 h \\ \hline
+RF03 & El sistema deberá mostrar al pasajero los asientos libres del turno seleccionado. & 10 h \\ \hline
+RF04 & El sistema deberá registrar el nombre, la cédula y el teléfono del pasajero antes de la compra. & 8 h \\ \hline
+RF05 & El sistema deberá permitir al pasajero comprar un boleto para un asiento libre. & 14 h \\ \hline
+RF06 & El sistema deberá generar un boleto digital con código único al confirmarse el pago. & 10 h \\ \hline
+RF07 & El sistema deberá registrar cada pago con un estado: pendiente, pagado, rechazado o anulado. & 10 h \\ \hline
+RF08 & El sistema deberá autenticar a los administradores y boleteros antes de darles acceso a sus funciones. & 6 h \\ \hline
+RF09 & El sistema deberá permitir al administrador crear, editar y desactivar rutas. & 8 h \\ \hline
+RF10 & El sistema deberá permitir al administrador crear, editar y desactivar horarios y turnos. & 8 h \\ \hline
+RF11 & El sistema deberá mostrar al pasajero su historial de compras. & 6 h \\ \hline
+RF12 & El sistema deberá permitir al pasajero cancelar su boleto hasta 2 horas antes de la salida. & 8 h \\ \hline
+RC01 & El sistema deberá responder en máximo 3 s en el 95\,\% de las consultas de rutas, horarios y asientos, con 50 usuarios concurrentes. & 8 h \\ \hline
+RC02 & El sistema deberá tener una disponibilidad mensual de al menos 99\,\%, sin contar el mantenimiento programado. & 10 h \\ \hline
+RC03 & El sistema deberá cifrar el 100\,\% de las comunicaciones con TLS 1.2 o superior. & 8 h \\ \hline
+RC04 & El sistema deberá permitir completar la compra en pantallas desde 360 px de ancho. & 6 h \\ \hline
+RC05 & El sistema deberá respaldar los datos cada 24 horas y conservar cada respaldo durante 30 días. & 6 h \\ \hline
+RC06 & El sistema deberá registrar usuario, fecha y acción en el 100\,\% de las operaciones de creación, edición y desactivación de rutas y turnos, y de anulación de pagos. & 6 h \\ \hline
+RC07 & El sistema deberá responder en máximo 5 s con 100 usuarios concurrentes durante la compra de boletos en hora pico. & 8 h \\ \hline
+RC08 & El sistema deberá cumplir un contraste mínimo de 4,5:1 en el texto normal de las pantallas de consulta, compra y boleto digital. & 4 h \\ \hline
+\end{longtable}
+\section{Priorización MoSCoW}
+Se usa el criterio de DSDM de mantener el esfuerzo Must en no más del 60\,\% \cite{dsdm}.
+\begin{longtable}{|p{1.1cm}|p{2cm}|p{12.1cm}|}\hline
+ID & MoSCoW & Justificación\\ \hline
+\endhead
+RF01 & Must & El pasajero necesita conocer las rutas disponibles para elegir su destino. \\ \hline
+RF02 & Must & Permite al pasajero saber los horarios de salida antes de comprar. \\ \hline
+RF03 & Must & Evita que se seleccionen asientos ya ocupados. \\ \hline
+RF04 & Must & Los datos son necesarios para identificar al pasajero que compra. \\ \hline
+RF05 & Must & Sin esta función no se pueden comprar boletos. \\ \hline
+RF06 & Must & Entrega al pasajero un comprobante de su compra. \\ \hline
+RF07 & Must & Permite verificar los pagos realizados. \\ \hline
+RF08 & Must & Evita el ingreso de personas no autorizadas. \\ \hline
+RF09 & Should & Facilita actualizar las rutas; al inicio pueden cargarse directamente en la base de datos. \\ \hline
+RF10 & Should & Permite modificar horarios; al inicio los cambios pueden hacerse directamente en la base de datos. \\ \hline
+RF11 & Could & Ayuda a revisar compras anteriores, pero no afecta la venta de boletos. \\ \hline
+RF12 & Should & Permite resolver cambios de viaje; al inicio puede atenderse en boletería. \\ \hline
+RC01 & Should & Evita esperas largas, aunque el sistema puede funcionar antes de optimizar este tiempo. \\ \hline
+RC02 & Must & Los pasajeros y boleteros necesitan que el sistema esté disponible para operar. \\ \hline
+RC03 & Must & Protege la información de los usuarios. \\ \hline
+RC04 & Should & Facilita el uso desde celulares; mientras tanto se puede usar otro dispositivo. \\ \hline
+RC05 & Should & Ayuda a recuperar información ante un problema; al inicio pueden hacerse respaldos manuales. \\ \hline
+RC06 & Should & Permite revisar las actividades realizadas, sin ser necesario para vender boletos. \\ \hline
+RC07 & Could & Evita problemas cuando ingresan muchos usuarios, poco probable en la etapa inicial. \\ \hline
+RC08 & Won't & Facilita la lectura en pantalla; la verificación completa se deja para una versión posterior. \\ \hline
+\end{longtable}
+
+Distribución del esfuerzo (160 h): Must 92 h (57,5\,\%), Should 50 h (31,25\,\%), Could 14 h (8,75\,\%) y Won't 4 h (2,5\,\%).
+\section{Modelo Kano}
+Se evaluaron ocho características, asociadas a RF01, RF02, RF03, RF05, RF06, RC01, RC02 y RC08. Respondieron cinco participantes: P01 (chofer), P02 (rol «Otro») y P03 a P05 (pasajeros). En la tabla, M es obligatorio, O unidimensional, A atractivo, I indiferente, R inverso y Q dudoso. En los empates se aplica la precedencia M, O, A, I, R, Q.
+
+\IfFileExists{tablas/kano.tex}{\input{tablas/kano.tex}}{}
+
+Comprar el boleto, recibirlo en formato digital, el tiempo de respuesta, la disponibilidad y la legibilidad resultan atractivos; las tres consultas resultan indiferentes. Estos resultados deben tomarse con cautela: nadie respondió «Me disgusta», por lo que ninguna respuesta podía clasificarse como M u O, y hay respuestas inversas y dudosas, lo que sugiere que las preguntas en negativo no se comprendieron bien. Además, la muestra es pequeña y el rol de P02 no está precisado.
+\section{Votación ponderada}
+Tres participantes (V01 a V03) repartieron puntos entre los 20 requisitos; su rol en el dominio no se registró. La respuesta de V02 sumaba 98 puntos en lugar de 100, por lo que se ajustó proporcionalmente solo para el cálculo; el archivo \texttt{votos.csv} conserva los valores originales. Las tres distribuciones son muy parecidas entre sí, lo que limita la diversidad de opiniones representada.
+
+\IfFileExists{tablas/votacion.tex}{\input{tablas/votacion.tex}}{}
+\section{Comparación de los tres órdenes}
+\IfFileExists{tablas/resumen.tex}{\input{tablas/resumen.tex}}{}
+
+\begin{longtable}{|l|c|c|c|}\hline
+ID & MoSCoW & Clase Kano & Rango por votos\\ \hline
+\endhead
+RF05 & M & A & 1\\
+RF03 & M & I & 2,5\\
+RF06 & M & A & 2,5\\
+RF02 & M & I & 4\\
+RF07 & M & -- & 5\\
+RC03 & M & -- & 6\\
+RF01 & M & I & 7\\
+RC01 & S & A & 8,5\\
+RC02 & M & A & 8,5\\
+RF04 & M & -- & 10\\
+RF09 & S & -- & 12,5\\
+RF10 & S & -- & 12,5\\
+RC04 & S & -- & 12,5\\
+RC05 & S & -- & 12,5\\
+RF08 & M & -- & 16,5\\
+RF12 & S & -- & 16,5\\
+RC06 & S & -- & 16,5\\
+RC07 & C & -- & 16,5\\
+RF11 & C & -- & 19\\
+RC08 & W & A & 20\\
+\hline
+\end{longtable}
+
+La correlación de Spearman \cite{spearman1904} indica una relación positiva alta entre MoSCoW y la votación: los siete requisitos más votados son Must. Las principales diferencias son RC01, que es Should pero empata en votos con RC02; y RF08, que es Must pero queda entre los menos votados, probablemente porque es una función interna que protege el acceso y no se percibe como beneficio directo.
+
+Kano coincide con las otras técnicas en RF05 y RF06. En cambio, RF01, RF02 y RF03 salen indiferentes pese a ser Must y recibir muchos puntos; se mantienen porque sin ellos no es posible elegir un viaje ni un asiento. RC08 es atractivo en Kano, pero último en la votación y Won't en MoSCoW. El símbolo -- señala requisitos no incluidos en el cuestionario Kano.
+\section{Lista priorizada final (versión 1)}
+La versión 1 incluye los diez requisitos Must (92 h, 57,5\,\%), ordenados según los votos:
+\begin{enumerate}
+\item RF05, compra del boleto.
+\item RF03, asientos libres.
+\item RF06, boleto digital.
+\item RF02, horarios y turnos.
+\item RF07, registro de pagos.
+\item RC03, cifrado de las comunicaciones.
+\item RF01, rutas y destinos.
+\item RC02, disponibilidad.
+\item RF04, datos del pasajero.
+\item RF08, autenticación del personal.
+\end{enumerate}
+Este orden expresa prioridad y no la secuencia de construcción, que debe respetar las dependencias.
+
+Quedan fuera los requisitos Should (RF09, RF10, RF12, RC01, RC04, RC05 y RC06), Could (RF11 y RC07) y Won't (RC08). Para respetar el límite del 60\,\% solo quedan 4 h disponibles y cada Should o Could requiere al menos 6 h. Mientras tanto, las rutas y los horarios se cargan en la base de datos, las cancelaciones se atienden en boletería y los respaldos son manuales. RC01 es el primer candidato para la siguiente versión.
+\bibliographystyle{ieeetr}
+\bibliography{referencias}
+\end{document}
