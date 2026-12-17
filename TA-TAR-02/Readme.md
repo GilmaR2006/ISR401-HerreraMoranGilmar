@@ -37,6 +37,8 @@ Comprobar que la prioridad de un requisito es una decisión respaldada por las p
 | `tablas/` | Tablas LaTeX que genera el script |
 | `evidencias/MANIFIESTO.md` | Registro de participantes sin datos personales |
 | `evidencias/cuestionario_kano.md` | Formato del cuestionario |
+| `evidencias/respuestas_formulario.csv` | Respuestas originales del cuestionario Kano |
+| `evidencias/respuestas_votacion.csv` | Respuestas originales de la votación |
 | `portada_TA-TAR-02.tex` y `.pdf` | Portada de una página para el SGA |
 
 ## 4. Compilación
@@ -85,7 +87,7 @@ Desde la carpeta `TA-TAR-02/`:
 python3 datos/calcular.py
 ```
 
-El script lee los CSV y genera `tablas/votacion.tex`, `tablas/kano.tex` y `tablas/resumen.tex`. Se detiene con un mensaje si faltan datos o si una votación no suma 100.
+El script lee los CSV y genera `tablas/votacion.tex`, `tablas/kano.tex` y `tablas/resumen.tex`. Se detiene con un mensaje si faltan datos Si una votación no suma 100, avisa y la ajusta proporcionalmente solo para el cálculo.
 
 | Cálculo | Método |
 |---|---|
@@ -98,7 +100,7 @@ Códigos MoSCoW: M (Must), S (Should), C (Could), W (Won't). Escala Kano: 1 me g
 
 ## 6. Datos personales
 
-No se publican nombres, cédulas, teléfonos ni rostros. Cada participante se identifica con un código (P01, P02, ...).
+No se publican nombres, cédulas, teléfonos ni rostros. Cada participante se identifica con un código (P01, P02, ... en Kano; V01, V02, ... en la votación).
 
 ## 7. Declaración de uso de inteligencia artificial
 
