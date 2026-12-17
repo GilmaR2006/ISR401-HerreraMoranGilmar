@@ -1,0 +1,87 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[spanish]{babel}
+\usepackage{lmodern}
+\usepackage[margin=2cm]{geometry}
+\usepackage{tabularx,longtable,array,hyperref}
+\title{Priorización de requisitos con MoSCoW, Kano y votación ponderada\\
+\large TA-TAR-02 --- Cooperativa de transporte interparroquial: boletos y turnos}
+\author{Herrera Morán Gilmar Javier}
+\date{Diciembre de 2026}
+\begin{document}
+\maketitle
+\section{Introducción y dominio}
+% Redacta: la cooperativa, los interesados y el alcance.
+\section{Requisitos (ISO/IEC/IEEE 29148)}
+% 12 funcionales y 8 de calidad con metrica. Cita la norma \cite{iso29148}.
+\cite{iso29148}
+\begin{longtable}{|p{1cm}|p{12.5cm}|p{1.8cm}|}\hline
+ID & Requisito & Esfuerzo\\ \hline
+\endhead
+\multicolumn{3}{|l|}{\textbf{Funcionales}}\\ \hline
+R01 &  &  \\ \hline
+R02 &  &  \\ \hline
+R03 &  &  \\ \hline
+R04 &  &  \\ \hline
+R05 &  &  \\ \hline
+R06 &  &  \\ \hline
+R07 &  &  \\ \hline
+R08 &  &  \\ \hline
+R09 &  &  \\ \hline
+R10 &  &  \\ \hline
+R11 &  &  \\ \hline
+R12 &  &  \\ \hline
+\multicolumn{3}{|l|}{\textbf{De calidad}}\\ \hline
+R13 & & \\ \hline
+R14 & & \\ \hline
+R15 & & \\ \hline
+R16 & & \\ \hline
+R17 & & \\ \hline
+R18 & & \\ \hline
+R19 & & \\ \hline
+R20 & & \\ \hline
+\end{longtable}
+\section{Priorización MoSCoW}
+% Categoria y justificacion de una linea por requisito.
+\begin{longtable}{|p{1cm}|p{2cm}|p{12.3cm}|}\hline
+ID & MoSCoW & Justificación\\ \hline
+\endhead
+R01 &  &  \\ \hline
+R02 &  &  \\ \hline
+R03 &  &  \\ \hline
+R04 &  &  \\ \hline
+R05 &  &  \\ \hline
+R06 &  &  \\ \hline
+R07 &  &  \\ \hline
+R08 &  &  \\ \hline
+R09 &  &  \\ \hline
+R10 &  &  \\ \hline
+R11 &  &  \\ \hline
+R12 &  &  \\ \hline
+R13 &  &  \\ \hline
+R14 &  &  \\ \hline
+R15 &  &  \\ \hline
+R16 &  &  \\ \hline
+R17 &  &  \\ \hline
+R18 &  &  \\ \hline
+R19 &  &  \\ \hline
+R20 &  &  \\ \hline
+\end{longtable}
+\section{Modelo Kano}
+% Las 8 caracteristicas, los participantes (P01...) y tu interpretacion.
+\IfFileExists{tablas/kano.tex}{\input{tablas/kano.tex}}{}
+\section{Votación ponderada}
+\IfFileExists{tablas/votacion.tex}{\input{tablas/votacion.tex}}{}
+\section{Comparación de los tres órdenes}
+\IfFileExists{tablas/resumen.tex}{\input{tablas/resumen.tex}}{}
+% Coincidencias, discrepancias y por que.
+\section{Lista priorizada final (versión 1)}
+% Que entra, que queda fuera y por que.
+\section{Declaración de uso de inteligencia artificial}
+% Herramienta y version: Claude (Anthropic), version que muestre tu app.
+% Para que se uso: estructura LaTeX, script calcular.py, plantillas y caratula.
+% Como se verifico: escribe lo que TU comprobaste.
+\bibliographystyle{ieeetr}
+\bibliography{referencias}
+\end{document}
